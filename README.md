@@ -1,52 +1,69 @@
+# Projeto Individual — Módulo 3: JSON Server
 
-# Projeto individual, Módulo 3 - Json Server | Gabriel da Silva Rocha
+Fake API REST criada com **JSON Server** como terceiro projeto individual do programa **Programadores Cariocas** (Prefeitura do Rio de Janeiro, Senac e Resilia). A API simula o backend de um restaurante, com clientes, chefes de cozinha, funcionários e menu.
 
-O objetivo do terceiro projeto individual do programa Programadores Cariocas é criar uma fake API Rest em JSON Server.
-
-
-## Autor
-- [Gabriel da Silva Rocha](https://twitter.com/biel2kh)
-
-
-## Funcionalidades
+## Funcionalidades (recursos da API)
 
 - [Clientes](https://restaurantebiel.onrender.com/clientes)
 - [Chefes de cozinha](https://restaurantebiel.onrender.com/chefes)
 - [Funcionários](https://restaurantebiel.onrender.com/funcionarios)
 - [Menu](https://restaurantebiel.onrender.com/menu)
 
-
 ## Demonstração
-https://restaurantebiel.onrender.com/ 
-Se quiser clonar esse repositório, você precisa fazer isso: 
-- 1 - Clone meu repositório
-- 2 - no terminal, faça "npm -i"
-- 3 - depois faça ng serve
-- E pronto. Happy Coding!
 
+https://restaurantebiel.onrender.com/
 
+## Como executar localmente
 
-## Rotas Personalizadas
-Rotas personalizadas utilizadas para manipulação de informações
+Pré-requisito: [Node.js](https://nodejs.org) instalado.
 
+```bash
+# Clone o repositório
+git clone https://github.com/heyitsgabriel/PROJETO3-Json-Server.git
 
-| metodo  | caminho       | exemplo                      |
+# Acesse a pasta do projeto
+cd PROJETO3-Json-Server
+
+# Instale as dependências
+npm install
+
+# Inicie a API (json-server na porta 3000)
+npm start
+```
+
+E pronto. Happy Coding!
+
+## Rotas personalizadas
+
+Rotas utilizadas para manipulação das informações:
+
+| Método | Caminho | Exemplo |
 | :---------- | :--------- | :---------------------------------- |
-| `GET (see all)` | `/"nome do caminho"/	` | 	/funcionarios|
-| `GET` | `	/"nome do caminho"/get/:id	` | /chefes/2|
-| `POST` | `/"nome do caminho"/create		` | 	/clientes/"ele vai criar automaticamente uma id nova"|
-| `PUT` | `/"nome do caminho"/update/:id	` | /menu/"mudar o que tem dentro da id de escolha"|
-| `DELETE` | `/"nome do caminho"/delete/:id` | /clientes/delete/"id que você quer deletar"|
+| `GET` (ver todos) | `/"nome do caminho"/` | `/funcionarios` |
+| `GET` | `/"nome do caminho"/get/:id` | `/chefes/2` |
+| `POST` | `/"nome do caminho"/create` | `/clientes/` (cria uma id nova automaticamente) |
+| `PUT` | `/"nome do caminho"/update/:id` | `/menu/` (altera o conteúdo da id escolhida) |
+| `DELETE` | `/"nome do caminho"/delete/:id` | `/clientes/delete/"id que você quer deletar"` |
 
-### Nomes dos caminhos:
-- Funcionarios
+### Nomes dos caminhos
+
+- Funcionários
 - Clientes
 - Chefes
 - Menu
 
-## Referência
+## Tecnologias
 
- - [Digital Ocean](https://www.digitalocean.com/community/tutorials/json-server)
- - [Dev.To](https://dev.to/youssefzidan/deploying-fake-back-end-server-database-using-json-server-github-and-heroku-1lm4#:~:text=%20Deploying%20Fake%20Back-End%20Server%20%26%20DataBase%20Using,3%20Creating%20the%20server%0ACreate%20account%20on...%20More%20)
- - [Render](https://dashboard.render.com/)
- - [NPM](https://www.npmjs.com/package/json-server)
+- Node.js
+- JSON Server
+
+## Referências
+
+- [Digital Ocean](https://www.digitalocean.com/community/tutorials/json-server)
+- [Dev.To](https://dev.to/youssefzidan/deploying-fake-back-end-server-database-using-json-server-github-and-render-4dbj)
+- [Render](https://dashboard.render.com/)
+- [NPM — json-server](https://www.npmjs.com/package/json-server)
+
+## Autor
+
+Gabriel da Silva Rocha — [GitHub](https://github.com/heyitsgabriel) · [LinkedIn](https://www.linkedin.com/in/gabriel-dev-junior/)
